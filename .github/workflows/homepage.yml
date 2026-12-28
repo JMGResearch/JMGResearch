@@ -1,0 +1,39 @@
+# Keeps the homepage up to date: reads the toolkits, redraws the pictures and fills in the live parts of
+# README.md. It saves only if something changed, so a quiet week leaves no trace.
+# Runs four times a day, after every change to this repository, or by hand (Actions > homepage > Run workflow).
+name: homepage
+
+on:
+  schedule:
+    - cron: "17 1,7,13,19 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: homepage
+
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Test the generator
+        run: python3 -m unittest discover -s homepage
+
+      - name: Read the toolkits and redraw the homepage
+        run: python3 homepage/build.py
+
+      - name: Save what changed
+        run: |
+          git add README.md assets
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git config user.name "JMGResearch"
+          git config user.email "291357779+JMGResearch@users.noreply.github.com"
+          git commit --quiet -m "Homepage: newest facts from the toolkits"
+          git pull --quiet --rebase
+          git push --quiet
