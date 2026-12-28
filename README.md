@@ -121,7 +121,7 @@ Then start the PC with the drive from the stick. The practice mode in the start 
 | [thor-triage](https://github.com/JMGResearch/thor-triage) | [![Tests of thor-triage](https://github.com/JMGResearch/thor-triage/actions/workflows/thor-triage.yml/badge.svg?branch=main)](https://github.com/JMGResearch/thor-triage/actions/workflows/thor-triage.yml) | 2.3.2 | 2026-12-27 |
 | [mobile-forensics](https://github.com/JMGResearch/mobile-forensics) | [![Tests of mobile-forensics](https://github.com/JMGResearch/mobile-forensics/actions/workflows/mobile-forensics.yml/badge.svg?branch=main)](https://github.com/JMGResearch/mobile-forensics/actions/workflows/mobile-forensics.yml) | 2.0.0 | 2026-12-27 |
 | [sophos-xgs-forensics](https://github.com/JMGResearch/sophos-xgs-forensics) | [![Tests of sophos-xgs-forensics](https://github.com/JMGResearch/sophos-xgs-forensics/actions/workflows/xgs-forensics.yml/badge.svg?branch=main)](https://github.com/JMGResearch/sophos-xgs-forensics/actions/workflows/xgs-forensics.yml) | 1.1.1 | 2026-12-27 |
-| [WipeDeploy](https://github.com/JMGResearch/Wipedeploy) | [![Tests of WipeDeploy](https://github.com/JMGResearch/Wipedeploy/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/JMGResearch/Wipedeploy/actions/workflows/tests.yml) | 2.1 | 2026-12-27 |
+| [WipeDeploy](https://github.com/JMGResearch/Wipedeploy) | [![Tests of WipeDeploy](https://github.com/JMGResearch/Wipedeploy/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/JMGResearch/Wipedeploy/actions/workflows/tests.yml) | 2.1 | 2026-12-28 |
 
 <!-- /status -->
 
