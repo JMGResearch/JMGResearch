@@ -78,7 +78,9 @@ cd mobile-forensics
 
 <br>
 
-You need a Linux PC that reaches the firewall. Leave the firewall switched on: turning it off destroys evidence. Put its address in place of `192.0.2.1`:
+You need a Linux PC. Leave the firewall switched on: turning it off destroys evidence.
+
+**Over the network.** Put the firewall's address in place of `192.0.2.1`:
 
 ```bash
 git clone https://github.com/JMGResearch/sophos-xgs-forensics
@@ -86,7 +88,19 @@ cd sophos-xgs-forensics
 ./xgs_forensic.sh --host 192.0.2.1 -c CASE1 -e "Your name"
 ```
 
-[All instructions](https://github.com/JMGResearch/sophos-xgs-forensics#readme), also for the boot stick that copies the disks
+**Over a console cable.** You type the password, the script does the rest and logs out at the end. Expect 30 to 45 minutes:
+
+```bash
+sudo ./xgs_forensic.sh --console /dev/ttyUSB0 -c CASE1 -e "Your name"
+```
+
+**From a copy of its disks.** Make the boot stick, start the firewall from it, then plug the stick into the PC:
+
+```bash
+sudo ./xgs_forensic.sh --usb -c CASE1_disk -e "Your name"
+```
+
+[All instructions](https://github.com/JMGResearch/sophos-xgs-forensics#readme), also for [making the boot stick](https://github.com/JMGResearch/sophos-xgs-forensics#boot-stick)
 
 </details>
 
