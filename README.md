@@ -8,7 +8,7 @@ Security research and tooling: breach triage, mobile forensics, firewall forensi
 
 <p align="center"><a href="https://github.com/JMGResearch/thor-triage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-thor-triage-dark.svg"><img src="assets/card-thor-triage-light.svg" width="412" alt="A PC: thor-triage 2.3.2 (Linux, Windows). Looks for signs of a break-in on Windows and Linux PCs."></picture></a><!--
 --><a href="https://github.com/JMGResearch/mobile-forensics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mobile-forensics-dark.svg"><img src="assets/card-mobile-forensics-light.svg" width="412" alt="A phone: mobile-forensics 2.0.0 (Linux). Collects evidence from Android phones and iPhones and ranks what looks like spyware."></picture></a><!--
---><a href="https://github.com/JMGResearch/sophos-xgs-forensics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sophos-xgs-forensics-dark.svg"><img src="assets/card-sophos-xgs-forensics-light.svg" width="412" alt="A Sophos firewall: sophos-xgs-forensics 1.2.0 (Linux). Collects evidence from XGS firewalls and ranks what looks like a backdoor or a rootkit."></picture></a><!--
+--><a href="https://github.com/JMGResearch/sophos-xgs-forensics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sophos-xgs-forensics-dark.svg"><img src="assets/card-sophos-xgs-forensics-light.svg" width="412" alt="A Sophos firewall: sophos-xgs-forensics 1.2.2 (Linux). Collects evidence from XGS firewalls and ranks what looks like a backdoor or a rootkit."></picture></a><!--
 --><a href="https://github.com/JMGResearch/Wipedeploy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-wipedeploy-dark.svg"><img src="assets/card-wipedeploy-light.svg" width="412" alt="A drive: WipeDeploy 2.1 (starts from a USB stick). Images, scans and wipes drives to NIST 800-88 with a certificate, then installs Windows."></picture></a></p>
 
 <!-- /cards -->
@@ -134,14 +134,14 @@ Then start the PC with the drive from the stick. The practice mode in the start 
 |:--|:--|:--|:--|
 | [thor-triage](https://github.com/JMGResearch/thor-triage) | [![Tests of thor-triage](https://github.com/JMGResearch/thor-triage/actions/workflows/thor-triage.yml/badge.svg?branch=main)](https://github.com/JMGResearch/thor-triage/actions/workflows/thor-triage.yml) | 2.3.2 | 2026-12-27 |
 | [mobile-forensics](https://github.com/JMGResearch/mobile-forensics) | [![Tests of mobile-forensics](https://github.com/JMGResearch/mobile-forensics/actions/workflows/mobile-forensics.yml/badge.svg?branch=main)](https://github.com/JMGResearch/mobile-forensics/actions/workflows/mobile-forensics.yml) | 2.0.0 | 2026-12-27 |
-| [sophos-xgs-forensics](https://github.com/JMGResearch/sophos-xgs-forensics) | [![Tests of sophos-xgs-forensics](https://github.com/JMGResearch/sophos-xgs-forensics/actions/workflows/xgs-forensics.yml/badge.svg?branch=main)](https://github.com/JMGResearch/sophos-xgs-forensics/actions/workflows/xgs-forensics.yml) | 1.2.0 | 2026-12-29 |
+| [sophos-xgs-forensics](https://github.com/JMGResearch/sophos-xgs-forensics) | [![Tests of sophos-xgs-forensics](https://github.com/JMGResearch/sophos-xgs-forensics/actions/workflows/xgs-forensics.yml/badge.svg?branch=main)](https://github.com/JMGResearch/sophos-xgs-forensics/actions/workflows/xgs-forensics.yml) | 1.2.2 | 2026-12-29 |
 | [WipeDeploy](https://github.com/JMGResearch/Wipedeploy) | [![Tests of WipeDeploy](https://github.com/JMGResearch/Wipedeploy/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/JMGResearch/Wipedeploy/actions/workflows/tests.yml) | 2.1 | 2026-12-28 |
 
 <!-- /status -->
 
 <!-- numbers -->
 
-<p align="center"><a href="https://github.com/JMGResearch/JMGResearch/blob/main/homepage/build.py"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg"><img src="assets/numbers-light.svg" width="412" alt="Counted in the code: 512 automatic tests, 48 YARA rules, 14,973 indicators of compromise."></picture></a><!--
+<p align="center"><a href="https://github.com/JMGResearch/JMGResearch/blob/main/homepage/build.py"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg"><img src="assets/numbers-light.svg" width="412" alt="Counted in the code: 513 automatic tests, 48 YARA rules, 14,973 indicators of compromise."></picture></a><!--
 --><a href="https://github.com/JMGResearch?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="412" alt="Written in Python 64%, Shell 24%, PowerShell 11%, YARA 1%."></picture></a></p>
 
 <!-- /numbers -->
@@ -150,8 +150,8 @@ Then start the PC with the drive from the stick. The practice mode in the start 
 
 <!-- news -->
 
-- 2026-12-29 **[XGS toolkit 1.2.0](https://github.com/JMGResearch/sophos-xgs-forensics/commit/1e5f1ae6cfbeac668869fb201037d16ae13431d6)**: checks an earlier installation and the start programs
-- 2026-12-29 **[XGS toolkit 1.1.2](https://github.com/JMGResearch/sophos-xgs-forensics/commit/6acff574d983578dc87b55e3da977d85cbdbe998)**: works with trimmed shells, logs out by itself
+- 2026-12-29 **[XGS toolkit 1.2.2](https://github.com/JMGResearch/sophos-xgs-forensics/commit/132e326db2e423d1334af87a644c2b6567eb4f9c)**: stops and logs out even where Ctrl-C is switched off
+- 2026-12-29 **[XGS toolkit 1.2.1](https://github.com/JMGResearch/sophos-xgs-forensics/commit/060986b260d2aca747df985b8d2738bd6990af57)**: logs out after Ctrl-C with older shells too
 - 2026-12-27 **[WipeDeploy 2.1](https://github.com/JMGResearch/Wipedeploy/commit/d970086965fdf7c7b5ba88093f02d8d549a35b1f6b9fd5c7cc019c6a67c922cb)**: looks at, images, scans and wipes drives, and installs Windows
 - 2026-12-27 **[Thor Triage 2.3.2](https://github.com/JMGResearch/thor-triage/commit/206eb96a966d108544154606d61ffb068b1cf07b)**: all scripts show the same version
 - 2026-12-27 **[Thor Triage 2.3.1](https://github.com/JMGResearch/thor-triage/commit/60053904724c226514a521440b933ddb34d087e8)**: sets THOR's hits on unchanged package files aside again
